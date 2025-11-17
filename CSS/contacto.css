@@ -1,0 +1,43 @@
+@charset "UTF-8";
+ /* Formatação padrão*/
+*{
+    margin: 0px;
+    padding: 0px;
+    
+}
+a{
+    text-decoration: none;
+}
+ /* Formatação do conteiner de contato*/
+ .contatos{
+    
+    background: #faf8f7 ;
+    margin: 0 auto;
+    width: 80%;border: 2px solid red;
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+ }
+ /* Formatação do imputs*/
+ input, textarea{
+    display: block;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 10px;
+    min-width: 200px;
+    width: 500px;
+    border: 1px solid #ccc;
+ }
+  textarea{
+    height: 50px;
+   }
+   input[type="submit"]{
+    margin: 0 auto;
+    border: 1px solid #fa7103;
+    width: 500px;
+   }
+ .redes-sociais i{
+text-transform: capitalize;
+
+    padding: 10px;
+ }
